@@ -63,6 +63,7 @@ Sigue estos pasos ordenadamente para desarrollar y entregar tu taller:
 | 15 | **Yira Gomez** | Métodos de Arreglos (`map`) | 1 reto |
 | 16 | **Juan David Cuervo** | Inmutabilidad y Operador Spread (`...`) | 1 reto |
 | 17 | **Gonzalo Garcia** | Desestructuración y `Object.entries` | 1 reto |
+| 18 | **Brillith Castellanos** | Asincronia y Callback | 2 reto |
 
 ---
 
@@ -644,6 +645,30 @@ function objetoAStringArray(objeto) {
   // Tip: Usa Object.entries() y map()
 }
 ```
+
+### 17. Brillith Castellanos
+**Tema:** Asincronia y Callback
+
+```javascript
+ // Ejercicio 1: setTimeout básico
+ // Usa setTimeout para mostrar un mensaje después de 2 segundos
+ // Debe retornar "mensaje retrasado" después del tiempo especificado
+ */
+function mensajeRetrasado(callback) {
+  // Tu código aquí
+}
+
+
+ // Ejercicio 2: Callback con error
+ // Simula una operación que puede fallar
+ // Si el parámetro exito es true, llama al callback con "operación exitosa"
+ // Si es false, llama al callback con null y el error "falló la operación"
+ 
+function operacionConError(exito, callback) {
+  // Tu código aquí
+}
+```
+
 
 ---
 
