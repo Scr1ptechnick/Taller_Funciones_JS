@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="css/style2.css">
+    <!-- Fuente moderna e intergaláctica de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars-bg"></div>
+    
+    <main class="form-container">
+        <!-- Importante: el ID 'formularioregistro' debe estar en la etiqueta <form> -->
+        <form id="formularioregistro" action="#">
+            <header class="form-header">
+                <div class="badge">SISTEMA DE REGISTRO</div>
+                <h1>Acceso al Portal</h1>
+                <p>Ingresa tus datos de identificación para validar tu perfil espacial.</p>
+            </header>
+
+            <!-- Sección 1: Datos de Identificación Personal -->
+            <fieldset class="form-section">
+                <legend>01. Información Personal</legend>
+                
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Alex" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="apellido">Apellido</label>
+                        <input type="text" id="apellido" name="apellido" placeholder="Ej. Vance" required>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="input-group">
+                        <!-- ID actualizado para emparejar con el script -->
+                        <label for="tipo_identificacion">Tipo de Documento</label>
+                        <select id="tipo_identificacion" name="tipo_identificacion" required>
+                            <option value="" disabled selected>Seleccione una opción</option>
+                            <option value="DNI">Documento Nacional de Identidad (DNI)</option>
+                            <option value="CC">Cédula de Ciudadanía (CC)</option>
+                            <option value="TI">Tarjeta de Identidad (TI)</option>
+                            <option value="PA">Pasaporte (PA)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <!-- ID actualizado -->
+                        <label for="numero_identificacion">Número de Documento</label>
+                        <input type="number" id="numero_identificacion" name="numero_identificacion" placeholder="1000000000" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <!-- ID actualizado -->
+                    <label for="nacimiento">Fecha de Nacimiento</label>
+                    <input type="date" id="nacimiento" name="nacimiento" required>
+                </div>
+            </fieldset>
+
+            <!-- Sección 2: Información de Contacto -->
+            <fieldset class="form-section">
+                <legend>02. Datos de Contacto</legend>
+
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label for="correo">Correo Electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="usuario@espacio.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <!-- ID actualizado a celular (o cel) -->
+                        <label for="celular">Número de Teléfono</label>
+                        <input type="tel" id="celular" name="celular" pattern="[0-9]{10}" placeholder="3001234567" title="Debe ser un número de 10 dígitos" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Sección 3: Ubicación y Domicilio -->
+            <fieldset class="form-section">
+                <legend>03. Domicilio</legend>
+
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label for="pais">País de Domicilio</label>
+                        <input type="text" id="pais" name="pais" placeholder="Ej. Colombia" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="ciudad">Ciudad de Domicilio</label>
+                        <input type="text" id="ciudad" name="ciudad" placeholder="Ej. Bogotá" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Sección 4: Confirmación y Políticas -->
+            <div class="checkbox-group">
+                <!-- ID actualizado -->
+                <input type="checkbox" id="tratamiento_datos" name="acepta_politica" required>
+                <label for="tratamiento_datos">
+                    Acepto la <a href="#" target="_blank">política de tratamiento de datos</a> y términos de servicio.
+                </label>
+            </div>
+
+            <button type="submit" class="cyber-button">Enviar Formulario</button>
+        </form>
+        
+        <div class="retos-container">
+            <h2>Prueba de Retos JS</h2>
+            
+            <!-- Reto 1 -->
+            <fieldset class="form-section">
+                <legend>Reto 1: Bucle FOR</legend>
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label for="input-reto1">Valor de N:</label>
+                        <input type="number" id="input-reto1" placeholder="Ej: 5">
+                    </div>
+                    <div class="input-group" style="justify-content: flex-end;">
+                        <button type="button" class="cyber-button" onclick="ejecutarReto1()">Ejecutar</button>
+                    </div>
+                </div>
+                <p class="reto-resultado" id="resultado-reto1">Resultado: </p>
+            </fieldset>
+
+            <!-- Reto 2 -->
+            <fieldset class="form-section">
+                <legend>Reto 2: Bucle WHILE</legend>
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label for="input-reto2">Límite:</label>
+                        <input type="number" id="input-reto2" placeholder="Ej: 5">
+                    </div>
+                    <div class="input-group" style="justify-content: flex-end;">
+                        <button type="button" class="cyber-button" onclick="ejecutarReto2()">Ejecutar</button>
+                    </div>
+                </div>
+                <p class="reto-resultado" id="resultado-reto2">Resultado: </p>
+            </fieldset>
+
+            <!-- Reto 3 -->
+            <fieldset class="form-section">
+                <legend>Reto 3: Bucle DO-WHILE</legend>
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label for="input-reto3">Límite:</label>
+                        <input type="number" id="input-reto3" placeholder="Ej: 5">
+                    </div>
+                    <div class="input-group" style="justify-content: flex-end;">
+                        <button type="button" class="cyber-button" onclick="ejecutarReto3()">Ejecutar</button>
+                    </div>
+                </div>
+                <p class="reto-resultado" id="resultado-reto3">Resultado: </p>
+            </fieldset>
+        </div>
+    </main>
+
+    <!-- Enlace a tu archivo de script -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>
